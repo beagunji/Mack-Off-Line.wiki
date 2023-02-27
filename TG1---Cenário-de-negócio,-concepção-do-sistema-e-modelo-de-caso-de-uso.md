@@ -40,6 +40,9 @@ Cadastrar lanchonete;
 
 ### **2. Descrever os casos de uso de forma resumida;**
 
+> * Receber Pedido:
+> A Lanchonete recebe os pedidos feitos pelos Usuários (professores e alunos), além das devidas informações de cada pedido.
+
 > * Cadastrar o usuário: 
 > Ao cadastrar o usuário é necessário que as pessoas (aluno, professores e funcionários) insiram dados pessoais, TIA ou DRT, para comprovar que são mackenzistas, após inserir os dados pessoais o usuário deve inserir um email e senha, para o acesso diário.
 

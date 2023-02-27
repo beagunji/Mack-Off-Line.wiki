@@ -28,15 +28,15 @@ O administrador do sistema será responsável em garantir a integridade do progr
 
 # Modelo de caso de uso:
 ### **1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);**
-> Cadastrar o usuário;
-Realizar pagamentos via PIX ou cartão de crédito/débito;
-Registrar a retirada do pedido;
-Processar a escolha da lanchonete realizada pelo usuário;
-Visualizar pedido;
-Ler o token do pedido;
-Consultar compras anteriores;
-Realizar login;
-Cadastrar lanchonete;
+> * Cadastrar o usuário;
+* Realizar pagamentos via PIX ou cartão de crédito/débito;
+* Registrar a retirada do pedido;
+* Processar a escolha da lanchonete realizada pelo usuário;
+* Visualizar pedido;
+* Ler o token do pedido;
+* Consultar compras anteriores;
+* Realizar login;
+* Cadastrar lanchonete;
 
 ### **2. Descrever os casos de uso de forma resumida;**
 

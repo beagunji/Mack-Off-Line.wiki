@@ -49,25 +49,25 @@ Cadastrar lanchonete;
 > * Realizar pagamentos via PIX ou cartão de crédito/débito:
 > O usuário, para realizar o pagamento deve escolher o método desejado e de acordo com a sua escolha, poderá prosseguir com os próximos passos. Ex: o pagamento via PIX gerará um código, já pagamentos via cartão, poderão ser feitos no crédito ou débito.
 
-> * Registrar a retirada do pedido;
+> * Registrar a retirada do pedido:
 > Após o cliente efetuar o pagamento e chegar na lanchonete para a retirada do pedido, o funcionário verifica o pedido confirmando a identidade do cliente, por meio do TIA ou DRT, sendo a pessoa autorizada, o funcionário então registra a  retirada do pedido no sistema, atualizando o status do pedido para "retirado". O sistema também gerará um recibo para o cliente, indicando que o pedido foi retirado e fornecendo informações relevantes, como o número do pedido e o valor total. Concluindo então o cliente recebe o pedido e o funcionário confirma a conclusão do processo de retirada no sistema.
 
-> * Processar a escolha da lanchonete realizada pelo usuário;
+> * Processar a escolha da lanchonete realizada pelo usuário:
 > Após entrar na área do Usuário, o sistema deve oferecer as lanchonetes disponíveis para o cliente escolher qual irá fazer a compra. Depois de selecionar a lanchonete escolhida, o sistema oferece as opções do cardápio na tela.
 
-> * Visualizar pedido;
+> * Visualizar pedido:
 > Assim que realizado o pagamento, o Usuário (professor e aluno) possui acesso ao seu pedido atual, assim como aos seus pedidos feitos anteriormente, em outras compras. As Lanchonetes também possuem esse acesso, visto que devem preparar os pedidos feitos.
 
-> * Ler o token do pedido;
+> * Ler o token do pedido:
 > O sistema deve gerar um número para cada pedido a fim de deixar registrado. Ao clicar na aba de ver os pedidos, o vendedor/ funcionário tem a possibilidade de visualizar, pelo token, o pedido de cada usuário e prepará-lo. Ao anunciar o pedido para entrega, o funcionário chamará o cliente através do token e confirmará a entrega. Todos os pedidos ficarão registrados no histórico e seu acesso será pelo número do token.
 
-> * Consultar compras anteriores;
+> * Consultar compras anteriores:
 > Dentro do sistema, haverá uma aba onde o usuário poderá acessar as informações das compras passadas. Após clicar na compra anterior desejada, dados disponíveis como: lanchonete, lanche, valor gasto, horário e data estarão disponíveis para o usuário ter acesso à visualização. 
 
-> * Realizar login;
+> * Realizar login:
 > Na interface de login do usuário, o sistema irá requisitar TIA ou DRT para alunos e professores ou, identificador para restaurantes e lanchonetes; senha e o teste de comprovação do usuário (“Eu não sou um robô"). Caso o usuário tenha perdido ou esquecido a senha, logo abaixo estará presente o recurso “Esqueci minha senha”. 
 
-> * Cadastrar lanchonete;
+> * Cadastrar lanchonete:
 > Para realizar o cadastro de uma nova lanchonete no menu principal do sistema, terá um ícone na aba Cadastro, de Cadastrar Lanchonete, quando o funcionário selecionar está opção, o sistema exibirá um formulário para o usuário preencher as informações básicas da lanchonete, como nome, endereço, telefone e horário de funcionamento. O usuário preenche os campos do formulário e clica no botão "Enviar", o sistema verifica se todas as informações obrigatórias foram fornecidas corretamente, com isso armazena as informações da lanchonete no banco de dados e exibe uma mensagem de confirmação para o usuário, informando que a lanchonete foi registrada com sucesso. Sendo assim, a lanchonete é exibida na lista de lanchonetes registradas no sistema.
 
 ### 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;

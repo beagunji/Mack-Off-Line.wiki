@@ -1,3 +1,5 @@
+# MACK OFF-LINE
+
 # **Cenário de negócio / Concepção:**
 
 ### **1. O problema ou oportunidade percebida;**

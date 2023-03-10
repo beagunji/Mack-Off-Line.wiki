@@ -50,61 +50,64 @@ As modificações feitas envolvem a criação da classe Estoque e descrição de
 
 Frame 1: 
 Frame destinado a criação do cadastro do usuário. O usuário deverá preencher com dados pessoais como nome, TIA, e-mail e senha.
-![FRAME1](https://user-images.githubusercontent.com/110856820/224354738-8587d35b-780a-4783-944c-251dff3b9e50.png)
 
+![FRAME1](https://user-images.githubusercontent.com/110856820/224354738-8587d35b-780a-4783-944c-251dff3b9e50.png)
 
 Frame 2:
 Frame destinado a adicionar o método de pagamento e deixar o método de pagamento salvo no aplicativo. Nas opções abaixo, há a escolha de deixar salvo seu cartão de débito ou crédito e outros (como por ex vales- refeições).  
-![FRAME2](https://user-images.githubusercontent.com/110856820/224354806-83730a15-7fda-4653-baad-32d7acdb414b.png)
 
+![FRAME2](https://user-images.githubusercontent.com/110856820/224354806-83730a15-7fda-4653-baad-32d7acdb414b.png)
 
 Frame 3:
 Frame destinado a escolha de pagamento. Com as informações do cartão salvas no aplicativo, o usuário tem as opções de pagamento facilitadas na hora da compra. 
+
 ![FRAME3](https://user-images.githubusercontent.com/110856820/224354880-03f526d0-a801-44b9-9e6f-6f9267ee73c9.png)
-
-
 
 Frame 4:
 Frame destinado a área de login do usuário. Para ter acesso, é necessário preencher os campos com o TIA  e a senha criada. 
 
-
+![FRAME4](https://user-images.githubusercontent.com/110856820/224356376-6fe9a8a7-6a37-42d8-b976-e01e7b324c04.png)
 
 Frame 5:
 Este frame é destinado na escolha da lanchonete/restaurante do usuário, onde possui o registro de todas as lanchonetes cadastradas no aplicativo.
 
-
+![FRAME5](https://user-images.githubusercontent.com/110856820/224356434-afc41da6-3543-448d-bd63-8707259847f7.png)
 
 Frame 6:
 Este frame é destinado na confirmação do pedido feito pelo usuário, tendo a possibilidade de visualização dos produtos escolhidos, acrescentar e/ou retirar o produto. Com isso, quando o pedido estiver confirmado é só selecionar ir para pagamento.
 
-
+![FRAME6](https://user-images.githubusercontent.com/110856820/224356506-38aa0e08-f6a7-450a-be17-b353d7e6139a.png)
 
 Frame 7:
 Este frame é destinado na escolha do cardápio da lanchonete/restaurante feita pelo usuário, ou seja, após o usuário selecionar o restaurante desejado, ele será encaminhado para a página de cardápios possuídos por essa lanchonete, podendo escolher qualquer um deles.
 
+![FRAME7](https://user-images.githubusercontent.com/110856820/224356567-a973f8d3-316c-48c6-8778-57a549de1679.png)
 
 Frame 8:
 Este frame é destinado na escolha dos produtos, feita pelo usuário, ou seja, após o usuário selecionar o cardápio escolhido, será encaminhado para os produtos do cardápio, onde selecionará os produtos desejados. Por fim, com todos os produtos selecionados à sua escolha, o usuário seleciona Confirmar Escolhas.
 
+![FRAME8](https://user-images.githubusercontent.com/110856820/224356619-feb4531a-2659-4fd0-96d1-c7fb62c3843e.png)
 
 Frame 9:
 Este frame é destinado nos histórico de pedidos, na visualização do usuário, tendo acesso a data e seu número de Token.
 
+![FRAME9](https://user-images.githubusercontent.com/110856820/224356662-17191b3e-681e-4dcc-a6b8-b7f7db7b94f4.png)
 
 **Visão do funcionário**
 
-
 Frame 10: O funcionário/ gerente deverá cadastrar a lanchonete no aplicativo através dessa aba. As informações obrigatórias serão: nome da lanchonete, CNPJ da empresa e senha. 
 
+![FRAME10](https://user-images.githubusercontent.com/110856820/224356724-94c17748-9717-47e6-b5dd-425aa147ab96.png)
 
 Frame 11:
 Frame destinado a visualização do pedido pelo funcionário. O funcionário abrirá o pedido do cliente pelo token gerado e terá acesso à visualização. Após a conclusão do pedido, o funcionário confirma a entrega do pedido. 
 
+![FRAME11](https://user-images.githubusercontent.com/110856820/224356764-df91e1f8-4a11-4921-8d76-8319bdb2b93d.png)
 
 Frame 12:
 Este frame é destinado nos histórico de pedidos, na visualização do funcionário, tendo acesso a data e seu número de Token.
 
-
+![FRAME12](https://user-images.githubusercontent.com/110856820/224356794-71726ef3-42bf-4cb8-a53f-2ed5543f697a.png)
 
 ### 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. 
 **Link interativo do protótipo:**

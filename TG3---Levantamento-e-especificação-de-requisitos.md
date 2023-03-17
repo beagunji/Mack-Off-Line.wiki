@@ -74,13 +74,13 @@ Ao ocorrer uma falha no uso de campos externos (autorização de pagamentos, sis
 Durante o processo de efetuação do pedido e a realização do pagamento, é essencial a rapidez no processo de autorização de cada etapa, principalmente no setor bancário em menos de um minuto, em 95% das vezes.
 
 
-**3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso. **
-**4. Crie seções para descrever os requisitos não funcionais;**
+### 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
+### 4. Crie seções para descrever os requisitos não funcionais;
 
 [Requisitos Funcionais e Não Funcionais - MACK OFF-LINE - TG3.pdf](https://github.com/beagunji/Mack-Off-Line/files/10996816/Requisitos.Funcionais.e.Nao.Funcionais.-.MACK.OFF-LINE.-.TG3.pdf)
 
 
-**5. Crie uma seção para descrever regras de negócio.**
+### 5. Crie uma seção para descrever regras de negócio.
 
 <html>
 <body>

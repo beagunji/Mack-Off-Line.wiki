@@ -20,6 +20,7 @@ O usuário pode creditar periodicamente crédito na sua conta.
 A Mack Off-Line deve gerar relatórios gerenciais mensais que mostram todos os pedidos feitos.
  
 Sistema:
+
 ●  	O sistema deve permitir que o cliente tenha acesso apenas ao catálogo de produtos disponíveis.
 
 ●  	O sistema deve gerar a cada dia para o administrador e estabelecimento lista de pedidos.

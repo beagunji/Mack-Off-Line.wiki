@@ -7,6 +7,66 @@
 
 **2. Vocês podem realizar uma coleta colaborativa entre os componentes do grupo. Experimente fazer uma rodada sozinhos, levem seus requisitos para a reunião e definam os requisitos de forma colaborativa.**
 
+2.1 REQUISITOS FUNCIONAIS
+
+O sistema Mack Off-line trata do gerenciamento da seguinte forma:
+
+Usuário:
+
+O usuário (cliente) deve confirmar o pedido.
+
+O usuário pode creditar periodicamente crédito na sua conta.
+
+A Mack Off-Line deve gerar relatórios gerenciais mensais que mostram todos os pedidos feitos.
+ 
+Sistema:
+●  	O sistema deve permitir que o cliente tenha acesso apenas ao catálogo de produtos disponíveis.
+
+●  	O sistema deve gerar a cada dia para o administrador e estabelecimento lista de pedidos.
+
+●  	O sistema deve gerar a cada dia uma lista de erros para manutenção.
+
+●  	O sistema deve possuir autenticação de 2 etapas, para segurança de identificação do usuário.
+
+●  	O sistema deve permitir alocações com no mínimo de 30 minutos de antecedência.
+
+●  	O sistema deve informar o tempo médio de preparação do pedido.
+
+●  	O sistema deve limitar o tempo de 15 minutos de antecedência para o cancelamento do pedido.
+
+●       Deverá estabelecer uma taxa de multa para usuários que não cancelam ou realizam pagamento.
+
+●  	O sistema deve informar e registrar a multa a ser cobrada.
+ 
+2.2 REQUISITOS NÃO FUNCIONAIS 
+
+C1. Confiabilidade 
+ 
+●      O sistema deve fazer backup dos arquivos/pedidos do sistema.
+
+●      O usuário deve ser capaz de acessar o sistema por meio de login e senha.
+
+●      O sistema deve ser capaz de recuperar os dados perdidos da última operação que realizou em caso de falha.
+
+C2. Eficiência
+ 
+● O sistema deve ser capaz de responder aos comandos on-line em menos de 5 segundos.
+
+● O sistema deve realizar a impressão de relatórios solicitados dentro de no máximo 30 segundos após sua requisição.
+
+● O sistema deve cancelar o pedido caso não haja confirmação até 2 dias úteis do pedido.
+
+● O sistema deve gerar no último dia útil de cada mês um resumo das locações feitas.
+
+● O Mack Off-line deve estar disponível diariamente para o usuário, 24h por dia (segunda-feira a segunda-feira).
+ 
+C3. Portabilidade
+ 
+●  O  sistema deve ser executado em computadores Intel Core i3 ou superior com  sistema operacional Windows 7 ou acima.
+
+●  O sistema deve ser capaz de armazenar os dados em base de dados Oracle ou Sybase.
+
+
 
 # Especificação de requisitos:
 

@@ -4,7 +4,8 @@
 
 ### 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
 
-![TG2_-_Modelagem_de_negocio_e_prototipacao](https://user-images.githubusercontent.com/110856820/224351659-fec48c88-b4d5-484f-a24a-004db5c60c5c.png)
+![TG2_-_Modelagem_de_negocio_e_prototipacao](https://user-images.githubusercontent.com/110856820/228989052-08061ac8-a7ab-464f-89d2-6f871bf42054.jpg)
+
 
 
 ### 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;

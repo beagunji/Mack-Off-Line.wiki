@@ -38,6 +38,8 @@ Sistema:
 ●       Deverá estabelecer uma taxa de multa para usuários que não cancelam ou realizam pagamento.
 
 ●  	O sistema deve informar e registrar a multa a ser cobrada.
+
+●       O sistema deve cancelar o pedido caso não haja confirmação até 2 dias úteis do pedido.
  
 2.2 REQUISITOS NÃO FUNCIONAIS 
 
@@ -54,8 +56,6 @@ C2. Eficiência
 ● O sistema deve ser capaz de responder aos comandos on-line em menos de 5 segundos.
 
 ● O sistema deve realizar a impressão de relatórios solicitados dentro de no máximo 30 segundos após sua requisição.
-
-● O sistema deve cancelar o pedido caso não haja confirmação até 2 dias úteis do pedido.
 
 ● O Mack Off-line deve estar disponível diariamente para o usuário, 24h por dia (segunda-feira a segunda-feira).
  

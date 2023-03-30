@@ -57,8 +57,6 @@ C2. Eficiência
 
 ● O sistema deve cancelar o pedido caso não haja confirmação até 2 dias úteis do pedido.
 
-● O sistema deve gerar no último dia útil de cada mês um resumo das locações feitas.
-
 ● O Mack Off-line deve estar disponível diariamente para o usuário, 24h por dia (segunda-feira a segunda-feira).
  
 C3. Portabilidade
@@ -139,7 +137,8 @@ Durante o processo de efetuação do pedido e a realização do pagamento, é es
 ### 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
 ### 4. Crie seções para descrever os requisitos não funcionais;
 
-[Requisitos Funcionais e Não Funcionais - MACK OFF-LINE - TG3.pdf](https://github.com/beagunji/Mack-Off-Line/files/10996816/Requisitos.Funcionais.e.Nao.Funcionais.-.MACK.OFF-LINE.-.TG3.pdf)
+[ATUALIZADO - Requisitos Funcionais e Não Funcionais - MACK OFF-LINE - Página1 - TG3.pdf](https://github.com/beagunji/Mack-Off-Line/files/11116989/ATUALIZADO.-.Requisitos.Funcionais.e.Nao.Funcionais.-.MACK.OFF-LINE.-.Pagina1.-.TG3.pdf)
+
 
 
 ### 5. Crie uma seção para descrever regras de negócio.

@@ -3,17 +3,69 @@
 [especificacao_caso_de_uso_aula - mack offline.pdf](https://github.com/beagunji/Mack-Off-Line/files/11357610/especificacao_caso_de_uso_aula.-.mack.offline.pdf)
 
 
-### CASO DE USO
-
-![Caso de uso Mack off-line](https://user-images.githubusercontent.com/110856820/235262910-d4cb131d-ce98-4d70-b38f-b6107a7cac3d.jpeg)
-
-
-
 # Crie um diagrama de sequência de projeto, considerando o caso de uso principal do sistema.
+
 
 
 # Aplique padrões GRASP para definir adequadamente responsabilidades aos objetos.
 
+![GRASPDiagrama](https://user-images.githubusercontent.com/110856820/236573944-3160301c-f314-43fe-ac4c-b55f8f497a7e.jpg)
+
 
 # Descreva como os padrões foram aplicados e o motivo de sua utilização.
+
+### Criador:
+
+* controlePedido cria Registradora
+
+* controlePedido cria Token
+
+* Venda cria Pagamento
+
+> > Motivo: Criamos estas novas instâncias para implementar um método que satisfaça as responsabilidades de determinada classe. Também para gerar menor dependência para facilitar a manutenção, além de garantir acoplamento baixo.
+
+
+
+### Especialista na Informação
+
+* Registradora: Sabe quando pedido foi finalizado
+
+* Pagamento: Sabe as formas de pagamento, subtotal, total, confirmação do pagamento
+
+* Lanchonete: Sabe os pedidos prontos, os status dos pedidos e pedidos em espera. 
+
+> > Motivo: baixo acoplamento e Coesão Alta permitem o encapsulamento das informações e a diminuição das requisições de serviços externos.
+
+
+
+### Acoplamento Baixo
+
+* finalizarPedido
+
+* realizarPagamento
+
+* efetuarPagamento
+
+> > Motivo: elementos são independentes e com isso, não sofrem com alterações em outros componentes e podem ser reutilizados e de fácil compreensão. 
+
+
+
+### Controlador
+
+* controlePedido
+		
+> > Motivo: aumenta as possibilidades de reutilização e de interfaces plugáveis, assim, gerando melhor visualização das atividades e operações do sistema.
+
+
+
+### Coesão Alta
+
+* Registradora
+
+* Venda
+
+* Pagamento
+
+> > Motivo: facilidade de compreensão, capacidade de ser reutilizar e fácil manutenção de forma simplificada.
+
 

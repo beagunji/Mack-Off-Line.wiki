@@ -9,7 +9,7 @@
 
 # Aplique padrões GRASP para definir adequadamente responsabilidades aos objetos.
 
-![GRASPDiagrama](https://user-images.githubusercontent.com/110856820/236573944-3160301c-f314-43fe-ac4c-b55f8f497a7e.jpg)
+![SequenceDiagram2 grasp](https://user-images.githubusercontent.com/110856820/236575037-929f9c43-fa6f-4d86-abc4-96272c6e05c9.jpg)
 
 
 # Descreva como os padrões foram aplicados e o motivo de sua utilização.

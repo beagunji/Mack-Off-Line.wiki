@@ -33,10 +33,17 @@ Token: organização e notifica o usuário sobre o status do pedido.
 
 
 ### ValidadorPagamento (provedora)
+
 GerenciamentoVenda: Acesso aos dados do pagamento, é necessário saber a descrição do pedido e o total a ser quitado.
+
 Firewall: proteger todo o processo de pagamento.
+
+
 ### Firewall (provedora)
+
 Pagamento: recebe proteção do Firewall durante todo o processo de pagamento.
+
+
 ### ConsoleCliente (provedora)
 ClienteMobile: ter acesso a interface própria do cliente.
 

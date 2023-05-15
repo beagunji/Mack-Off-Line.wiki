@@ -45,9 +45,11 @@ Pagamento: recebe proteção do Firewall durante todo o processo de pagamento.
 
 
 ### ConsoleCliente (provedora)
-ClienteMobile: ter acesso a interface própria do cliente.
+
+* ClienteMobile: ter acesso a interface própria do cliente.
 
 
 ### ConsoleEstabelecimento (provedora)
-EstabelecimentoDesktop: ter acesso a interface própria do estabelecimento.
+
+* EstabelecimentoDesktop: ter acesso a interface própria do estabelecimento.
 

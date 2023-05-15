@@ -23,13 +23,13 @@
 
 ### GerenciadorLogins (provedora)
 
-ConsoleCliente: armazena todos os dados dos cadastros dos clientes.
+* ConsoleCliente: armazena todos os dados dos cadastros dos clientes.
 
-ConsoleEstabelecimento: armazena todos os dados cadastrais dos estabelecimentos.
+* ConsoleEstabelecimento: armazena todos os dados cadastrais dos estabelecimentos.
 
-GerenciamentoVenda (provedora)
+* GerenciamentoVenda (provedora)
 
-Token: organização e notifica o usuário sobre o status do pedido.
+* Token: organização e notifica o usuário sobre o status do pedido.
 
 
 ### ValidadorPagamento (provedora)

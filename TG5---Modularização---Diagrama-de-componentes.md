@@ -19,7 +19,8 @@
 ### GerenciadorEstoque (provedora)
 
 * GerenciamentoVenda: acesso aos dados dos produtos disponíveis.
-GerenciadorLogins (provedora)
+
+### GerenciadorLogins (provedora)
 ConsoleCliente: armazena todos os dados dos cadastros dos clientes.
 ConsoleEstabelecimento: armazena todos os dados cadastrais dos estabelecimentos.
 GerenciamentoVenda (provedora)

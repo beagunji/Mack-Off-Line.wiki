@@ -26,10 +26,10 @@ ConsoleCliente: armazena todos os dados dos cadastros dos clientes.
 ConsoleEstabelecimento: armazena todos os dados cadastrais dos estabelecimentos.
 GerenciamentoVenda (provedora)
 Token: organização e notifica o usuário sobre o status do pedido.
-ValidadorPagamento (provedora)
+### ValidadorPagamento (provedora)
 GerenciamentoVenda: Acesso aos dados do pagamento, é necessário saber a descrição do pedido e o total a ser quitado.
 Firewall: proteger todo o processo de pagamento.
-Firewall (provedora)
+### Firewall (provedora)
 Pagamento: recebe proteção do Firewall durante todo o processo de pagamento.
 ConsoleCliente (provedora)
 ClienteMobile: ter acesso a interface própria do cliente.

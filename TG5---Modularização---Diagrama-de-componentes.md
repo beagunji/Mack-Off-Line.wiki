@@ -42,7 +42,7 @@
 
 ### Firewall (provedora)
 
-Pagamento: recebe proteção do Firewall durante todo o processo de pagamento.
+* Pagamento: recebe proteção do Firewall durante todo o processo de pagamento.
 
 
 ### ConsoleCliente (provedora)

@@ -31,8 +31,8 @@ GerenciamentoVenda: Acesso aos dados do pagamento, é necessário saber a descri
 Firewall: proteger todo o processo de pagamento.
 ### Firewall (provedora)
 Pagamento: recebe proteção do Firewall durante todo o processo de pagamento.
-ConsoleCliente (provedora)
+### ConsoleCliente (provedora)
 ClienteMobile: ter acesso a interface própria do cliente.
-ConsoleEstabelecimento (provedora)
+### ConsoleEstabelecimento (provedora)
 EstabelecimentoDesktop: ter acesso a interface própria do estabelecimento.
 

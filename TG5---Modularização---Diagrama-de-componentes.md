@@ -21,6 +21,7 @@
 
 * GerenciamentoVenda: acesso aos dados dos produtos disponíveis.
 
+
 ### GerenciadorLogins (provedora)
 
 * ConsoleCliente: armazena todos os dados dos cadastros dos clientes.

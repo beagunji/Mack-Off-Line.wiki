@@ -35,9 +35,9 @@
 
 ### ValidadorPagamento (provedora)
 
-GerenciamentoVenda: Acesso aos dados do pagamento, é necessário saber a descrição do pedido e o total a ser quitado.
+* GerenciamentoVenda: Acesso aos dados do pagamento, é necessário saber a descrição do pedido e o total a ser quitado.
 
-Firewall: proteger todo o processo de pagamento.
+* Firewall: proteger todo o processo de pagamento.
 
 
 ### Firewall (provedora)

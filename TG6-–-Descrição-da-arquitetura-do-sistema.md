@@ -2,3 +2,6 @@
 
 
 ## Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
+
+
+### Arquitetura escolhida: Padrão de Arquitetura em Camadas

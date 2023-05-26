@@ -8,3 +8,6 @@
 ***
 
 ### Arquitetura escolhida: Padrão de Arquitetura em Camadas
+
+
+![PackageDiagram](https://github.com/beagunji/Mack-Off-Line/assets/110856820/1624ab6f-7296-4801-a6a1-1058e7ff4400)
